@@ -1,39 +1,69 @@
-ApexPlanet Data Analytics Internship
+# ApexPlanet Internship – Task 1
+## Data Immersion and Wrangling
 
-Task 1: Data Immersion & Wrangling
+### Project Overview
+This project focuses on understanding, assessing, cleaning, and preparing a sales transaction dataset for analysis.
 
-Project Overview
+### Objective
+To perform data exploration, identify data quality issues, apply necessary cleaning and transformations, and generate an analysis-ready dataset.
 
-This project focuses on exploring, assessing, cleaning and transforming the Online Retail II dataset as part of my Data Analytics Internship at ApexPlanet Software Pvt. Ltd.
+### Dataset Information
+- Total Records: 1,000
+- Original Columns: 12
+- Domain: Sales Transactions
+- Data Period: January 2025 – January 2026
 
-Dataset
+### Tasks Performed
 
-The dataset contains online retail transaction records from two periods:
+1. Data Access and Familiarization
+2. Data Dictionary Creation
+3. Missing Value Assessment
+4. Duplicate Record Assessment
+5. Text Consistency Validation
+6. Date and Data Type Validation
+7. Outlier Detection Using IQR
+8. Boxplot Visualization
+9. Outlier Investigation
+10. Missing Value Treatment
+11. Data Cleaning and Transformation
+12. Final Data Quality Validation
 
-- 2009–2010
-- 2010–2011
+### Key Findings
+- 20 missing values in Age.
+- 13 missing values in City.
+- No completely duplicated rows.
+- 8 repeated Order_ID occurrences beyond the first.
+- 19 statistical outliers in Total_Sales.
+- No invalid dates.
+- No text values with leading or trailing spaces.
+- All sales values match Quantity multiplied by Unit_Price.
 
-Tools Used
+### Data Cleaning Decisions
+- Missing Age values were replaced with the median.
+- Missing City values were labelled as Unknown.
+- Repeated Order_ID records were retained and flagged for investigation.
+- Statistical outliers were retained because their values were mathematically consistent and no confirmed data errors were established.
 
+### Tools and Technologies
 - Python
 - Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 - Google Colab
 - Microsoft Excel
 - GitHub
 
-Work Completed
+### Deliverables
+- Jupyter Notebook
+- Data Cleaning Script
+- Cleaned Dataset
+- Data Dictionary
+- Data Quality Report
+- Outlier Report
+- Outlier Investigation Report
 
-- Dataset loading and exploration
-- Data Dictionary preparation
-- Data type inspection
-- Missing value assessment
-- Duplicate record assessment
-- Identification of unusual quantities and prices
-- Data cleaning and transformation
+### Conclusion
+The project involved systematic data assessment, cleaning, validation, and transformation. The resulting dataset is prepared for further analysis, with unresolved identifier issues and statistical outliers documented for business verification.
 
-Project Files
-
-- Data_Dictionary.xlsx
-- data_cleaning.py
-- Task1_Data_Immersion_and_Wrangling.ipynb
-- online_retail_cleaned.csv
+**Internship Organization:** ApexPlanet Software Pvt. Ltd.
